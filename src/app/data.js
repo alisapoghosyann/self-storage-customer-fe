@@ -1,0 +1,15 @@
+export const data = {
+  fontFamily: 'family-name:var(--font-geist-sans)',
+  borderRadius: 'rounded-[8px]',
+  type: '',
+  bgColor: 'bg-gray-500',
+  shadow: 'shadow-lg',
+  borderBottomRadius: 'rounded-b-[20px]',
+  borderColor: 'border-gray-300',
+  borderWidth: 'border',
+  badgeBgColor: 'bg-gray-200',
+  textColor: 'text-gray-500',
+  cardBorder: 'border-gray-500',
+  testimonialsRate: 5,
+  rateNumber: 4.5,
+};

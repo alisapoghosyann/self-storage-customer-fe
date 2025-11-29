@@ -1,0 +1,16 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_9784_44145" fill="white">
+<rect x="1.90479" y="3.93494" width="38.0952" height="6.01504" rx="0.5"/>
+</mask>
+<rect x="1.90479" y="3.93494" width="38.0952" height="6.01504" rx="0.5"   stroke-width="2" mask="url(#path-1-inside-1_9784_44145)"/>
+<mask id="path-2-inside-2_9784_44145" fill="white">
+<rect x="1.90479" y="35.0126" width="38.0952" height="2.00501" rx="0.5"/>
+</mask>
+<rect x="1.90479" y="35.0126" width="38.0952" height="2.00501" rx="0.5"  stroke-width="2" mask="url(#path-2-inside-2_9784_44145)"/>
+<line x1="6.91479" y1="9.94995" x2="6.91479" y2="35.0126" stroke="currentColor" stroke-width="2"/>
+<line x1="35.9875" y1="9.94995" x2="35.9875" y2="35.0126" stroke="currentColor" stroke-width="2"/>
+<path d="M12.9324 14.9625H29.975" stroke="currentColor"  stroke-width="2" stroke-linecap="round"/>
+<path d="M12.9324 19.975H29.975" stroke="currentColor"  stroke-width="2" stroke-linecap="round"/>
+<path d="M12.9324 24.9875H29.975" stroke="currentColor"  stroke-width="2" stroke-linecap="round"/>
+<path d="M12.9324 30.0001H29.975" stroke="currentColor"  stroke-width="2" stroke-linecap="round"/>
+</svg>

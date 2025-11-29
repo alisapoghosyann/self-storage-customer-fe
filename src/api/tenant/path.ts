@@ -1,0 +1,10 @@
+export const PATH_TENANT = 'tenant';
+export const PATH_TENANT_CREATE = PATH_TENANT + '/change';
+export const PATH_CONTACT_CREATE = PATH_TENANT + '/contacts';
+export const PATH_TENANT_VERIFY = PATH_TENANT + '/verify';
+export const PATH_TENANT_RESET = PATH_TENANT + '/changePassword';
+export const PATH_TENANT_CREATE_BYID = PATH_TENANT + '/createTenant';
+export const PATH_TENANT_FORGOT = PATH_TENANT + '/forgotPassword';
+export const PATH_TENANT_LOGIN = PATH_TENANT + '/login';
+export const PATH_TENANT_RESEND = PATH_TENANT + '/refresh';
+export const PATH_TENANT_VERIFYOTP = PATH_TENANT + '/verifyOtp';

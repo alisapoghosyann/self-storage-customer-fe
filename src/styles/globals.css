@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.range-slider .range-slider__thumb {
+  background-color: white !important;
+  border: 4px solid #1f87c3 !important;
+  width: 18px !important;
+  height: 18px !important;
+}
+
+.range-slider .range-slider__range {
+  background-color: #136da2 !important;
+}
+
+.range-slider {
+  height: 12px !important;
+}
+
+input[id^='react-select-'] {
+  opacity: 1 !important;
+}
+
+.react-datepicker {
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  height: 388px !important;
+  float: right !important;
+  position: absolute !important;
+  left: -73px !important;
+}
+
+.react-datepicker__header {
+  background-color: white !important;
+  border-bottom: 0px !important;
+  padding-top: 24px !important;
+  border-top-left-radius: 12px !important;
+  border-top-right-radius: 12px !important;
+}
+
+.react-datepicker__month-container {
+  width: 334px !important;
+  height: 388px !important;
+  border-radius: 12px !important;
+  background-color: white !important;
+}
+
+.react-datepicker__month {
+  width: 100% !important;
+  padding-inline: 24px !important;
+  margin: 0 !important;
+  border-top: 0px !important;
+}
+
+.react-datepicker__week {
+  width: 100% !important;
+  display: flex !important;
+}
+
+.react-datepicker__day {
+  width: 40px !important;
+  height: 36px !important;
+  margin: 0px !important;
+  padding: 0px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #0f172a !important;
+}
+
+.react-datepicker__day--outside-month {
+  color: #94a3b8 !important;
+}
+
+.react-datepicker__day--selected {
+  background-color: #136da2 !important;
+  color: white !important;
+  font-weight: 700 !important;
+  font-size: 12px !important;
+}
+
+.react-datepicker__triangle {
+  display: none !important;
+}
+
+.react-datepicker__navigation-icon {
+  color: #94a3b8 !important;
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: #136da2 !important;
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: #94a3b8 !important;
+}
+
+.react-datepicker__navigation:active
+  .react-datepicker__navigation-icon::before {
+  border-color: #136da2 !important;
+}
+.react-datepicker__navigation--previous,
+.react-datepicker__navigation--next {
+  width: 20px !important;
+  height: 20px !important;
+  z-index: 1000 !important;
+}
+
+.react-datepicker__day-names {
+  width: 100% !important;
+  display: flex !important;
+  margin-inline: 24px !important;
+  padding-top: 12px !important;
+  border-bottom: 0px !important;
+  border-top: 1px solid #f1f5f9 !important;
+  max-width: 286px !important;
+}
+
+.react-datepicker__day-name {
+  width: 40px !important;
+  margin: 0px !important;
+  padding: 0px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #0f172a !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+}
+
+.react-datepicker__current-month {
+  padding-bottom: 16px !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+  text-align: left !important;
+  padding-left: 24px !important;
+  color: #0f172a !important;
+}
+
+.scrollable-list {
+  overflow-y: auto;
+  max-height: 220px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollable-list::-webkit-scrollbar {
+  display: none;
+}
